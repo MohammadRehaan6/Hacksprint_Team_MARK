@@ -1,0 +1,6 @@
+Flask
+spacy
+phonenumbers
+python-dotenv
+requests
+reportlab
